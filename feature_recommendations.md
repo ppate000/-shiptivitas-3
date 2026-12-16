@@ -33,3 +33,10 @@ The Kanban board was released on June 2, 2018. Average daily active users increa
 ## Conclusion
 
 The increase in daily active users following the Kanban board release suggests that workflow management features may be valuable to Shiptivitas customers. Task reminders, collaboration tools, and productivity tracking are three opportunities to build on that engagement. The expected impacts above are proposed targets rather than proven forecasts and should be tested with controlled experiments.
+
+## Supporting Files
+
+- [SQL Queries](https://github.com/ppate000/-shiptivitas-3/blob/forage-task-3/answer.sql)
+- [Daily Active Users Graph](https://github.com/ppate000/-shiptivitas-3/blob/forage-task-3/daily_active_users.png)
+- [Daily Status Changes Graph](https://github.com/ppate000/-shiptivitas-3/blob/forage-task-3/daily_status_changes.png)
+- [Graph Generation Script](https://github.com/ppate000/-shiptivitas-3/blob/forage-task-3/generate_graphs.py)
